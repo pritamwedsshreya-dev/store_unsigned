@@ -1858,8 +1858,10 @@ create policy "Public update quotes" on quotes for update using (true);</pre>
         await syncFromCloud();
       }
       if (window.location.hash === "#admin") {
-        switchMainView("admin");
-      }
+  switchMainView("admin");
+} else {
+  switchMainView("designer");
+}
       lucide.createIcons();
     });
   </script>
